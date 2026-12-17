@@ -240,7 +240,7 @@ namespace AoShinhoServ_Monitor
                             break;
                         case "robrowser":
                             if (Properties.Settings.Default.DevMode)
-                                cmd = @"npm run live";
+                                cmd = @"npm run dev";
                             else
                                 cmd = @"npm run serve";
                             path = cmdPath;
